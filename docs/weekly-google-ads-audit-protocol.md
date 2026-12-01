@@ -112,10 +112,12 @@ as fact.
   September $2,580 at $117).
 - Byers Fence (870-428-8862): under the MCC but REK does not manage its
   PPC. Exclude it from scoring and deep dives.
-- Herrell Plumbing (113-422-7395): REK runs the LSA only. The client
-  re-enabled its own two Smart campaigns on Sep 18 and 25, 2026
-  (herrellplumbing@gmail.com). Not REK-managed PPC; exclude from scoring,
-  deep dives, and the no-optimization reminder.
+- Herrell Plumbing (113-422-7395): PPC is REK-managed as of Nov 2, 2026
+  (rek-gsc-pipeline PR #471). Score it like any other search account. Before
+  that date REK ran the LSA only and the client ran its own Smart campaigns.
+- Logins seen in change history: sheokand003 (gmail) is Manoj, REK's PPC
+  manager. paidads@rekmarketing.com is Navdeep from Nucleo. Both count as
+  REK work.
 - Premium Medication Refills (722-095-3380): paused as of Sep 2026. Report
   as paused; no change list until it restarts.
 - Scope (Tom, Sep 4, 2026): Local Services Ads campaigns and LSA-only
