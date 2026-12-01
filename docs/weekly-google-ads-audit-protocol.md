@@ -134,6 +134,15 @@ as fact.
 - Read change_event for the last 30 days before writing findings. REK
   hand-work often explains what looks like an anomaly. Hand-work the API
   cannot see belongs in Known account context.
+- change_event is not the whole change history. It returns nothing for edits
+  made in Google Ads Editor (zero GOOGLE_ADS_EDITOR rows across 28 accounts,
+  Nov 2026), for shared negative list keywords, or for conversion action
+  settings. Before writing "no changes", "cleanup stalled", or "list not
+  applied", also check change_status for the same window (bursts of keyword,
+  budget, or campaign edits with no change_event row are Editor uploads) and
+  compare the shared lists and conversion actions with last week's report.
+  M&S Asphalt and The Counseling Group were both wrongly called untouched
+  this way; Tom works both in Editor.
 - Reconcile every "confirmed" dollar total against its line items before
   the report goes out. Show the components.
 - Dedupe proposed negatives against the live shared lists
