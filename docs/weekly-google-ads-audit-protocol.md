@@ -115,6 +115,26 @@ as fact.
 - Herrell Plumbing (113-422-7395): PPC is REK-managed as of Nov 2, 2026
   (rek-gsc-pipeline PR #471). Score it like any other search account. Before
   that date REK ran the LSA only and the client ran its own Smart campaigns.
+- Keegan Construction (145-989-4386): new REK client, linked to the MCC on
+  Dec 3, 2026. Kitchen, bathroom and whole-home remodeling in the Orlando
+  area. Include it in the fleet table and scoring from the first run after
+  that date. Everything before Dec 3 is the previous agency's work (Kaizen
+  Acquisition, login justin@kaizenacquisition.com, manager link now
+  inactive), not REK's. That history is one Search campaign, "Kitchen
+  Remodeling Orlando Leads", on Maximize Clicks at $130/day. It served from
+  Aug 17 to Nov 4, 2026 and spent $8,939.90 for 530 clicks and 4 conversions
+  ($16.87 CPC, about $2,235 per conversion). It has been paused since Nov 4.
+  Treat those numbers as the baseline REK inherited. While the campaign is
+  paused for the REK rebuild, report the account as "paused, pre-launch"
+  and do not flag zero spend or no changes. Flag this before launch: $130/day
+  is about $3,950/mo, and the proposal discussed a $1,500/mo ad budget across
+  Search and LSA (Nov 24, 2026 email; the split was not confirmed as of
+  Dec 3), so the daily budget has to come down before anyone enables the
+  campaign. The ad lands on keeganconstructionfl.com, a kitchen landing page
+  that carries the Ads tag. The main site is keeganconstructionllc.com. Two
+  "Calls from ads" actions and "Submit lead form (3)" are enabled and
+  primary, so check calls for double counting when scoring Conversion
+  Tracking.
 - Logins seen in change history: sheokand003 (gmail) is Manoj, REK's PPC
   manager. paidads@rekmarketing.com is Navdeep from Nucleo. Both count as
   REK work.
