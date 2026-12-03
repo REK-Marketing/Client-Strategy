@@ -116,25 +116,58 @@ as fact.
   (rek-gsc-pipeline PR #471). Score it like any other search account. Before
   that date REK ran the LSA only and the client ran its own Smart campaigns.
 - Keegan Construction (145-989-4386): new REK client, linked to the MCC on
-  Dec 3, 2026. Kitchen, bathroom and whole-home remodeling in the Orlando
-  area. Include it in the fleet table and scoring from the first run after
-  that date. Everything before Dec 3 is the previous agency's work (Kaizen
-  Acquisition, login justin@kaizenacquisition.com, manager link now
-  inactive), not REK's. That history is one Search campaign, "Kitchen
-  Remodeling Orlando Leads", on Maximize Clicks at $130/day. It served from
-  Aug 17 to Nov 4, 2026 and spent $8,939.90 for 530 clicks and 4 conversions
-  ($16.87 CPC, about $2,235 per conversion). It has been paused since Nov 4.
-  Treat those numbers as the baseline REK inherited. While the campaign is
-  paused for the REK rebuild, report the account as "paused, pre-launch"
-  and do not flag zero spend or no changes. Flag this before launch: $130/day
-  is about $3,950/mo, and the proposal discussed a $1,500/mo ad budget across
-  Search and LSA (Nov 24, 2026 email; the split was not confirmed as of
-  Dec 3), so the daily budget has to come down before anyone enables the
-  campaign. The ad lands on keeganconstructionfl.com, a kitchen landing page
-  that carries the Ads tag. The main site is keeganconstructionllc.com. Two
-  "Calls from ads" actions and "Submit lead form (3)" are enabled and
-  primary, so check calls for double counting when scoring Conversion
-  Tracking.
+  Dec 3, 2026, which is also the Service Start Date in the service agreement
+  (revised Nov 30, 2026). Full-service client: new website, local SEO, Google
+  Ads and LSA, GBP and review generation. Four residential services: kitchen
+  remodeling, bathroom remodeling, whole-home renovations and outdoor
+  kitchens. Include it in the fleet table and scoring from the first run
+  after Dec 3. Terms from the agreement that change how to audit it:
+  - Budget: $1,500/mo combined across Search and LSA, paid to Google. REK
+    does not plan above $1,500 without the client's written approval. Months
+    1 and 2 are Search only: $1,000 bathroom and $500 kitchen, about $33 and
+    $16 a day. Once LSA is verified it takes the first share and Search is
+    lowered so the two still total $1,500. Judge pacing on the combined
+    figure. The agreement says actual charges can land somewhat above or
+    below $1,500, so flag daily budgets that sum above about $49/day, not a
+    month that overdelivers slightly.
+  - Campaign plan: one campaign per service, each with its own ad groups,
+    keywords and landing page. Bathroom and kitchen launch first, in weeks 2
+    to 3. Whole-home and outdoor kitchen are built within 90 days and launch
+    only when the client approves the added spend, so those two sitting
+    paused is intended.
+  - Geo: about 25 miles around Apopka. Core markets: Apopka, Altamonte
+    Springs, Longwood, Maitland, Winter Park, Lake Mary, Windermere and
+    Winter Garden. Secondary markets, not excluded: Ocoee, Sanford, Winter
+    Springs, Oviedo, Tuscawilla and some Orlando neighborhoods. REK makes no
+    significant service-area exclusion or permanent targeting change without
+    client approval, so any location exclusion goes on the confirm-first
+    list, never the greenlight list.
+  - Tracking: CallRail calls and website forms create leads in PMSuite.
+    PMSuite statuses (Qualified, Estimate Booked, Project Sold) return to
+    Google Ads as offline conversions through Zapier. Until that is built,
+    expect only call and form actions, and do not call tracking dirty for
+    the missing offline actions.
+  - Cadence: weekly search-term and call review, negatives, and bid and
+    budget work are contract deliverables, so a week with spend and no
+    changes is a real miss here. The 90-day review is due about Mar 3, 2027:
+    cost per qualified lead and per booked estimate, by service and market.
+  - Inherited history: everything before Dec 3 is the previous agency's work
+    (Kaizen Acquisition, login justin@kaizenacquisition.com, manager link
+    now inactive), not REK's. It is one Search campaign, "Kitchen Remodeling
+    Orlando Leads", on Maximize Clicks at $130/day. It served from Aug 17 to
+    Nov 4, 2026 and spent $8,939.90 for 530 clicks and 4 conversions ($16.87
+    CPC, about $2,235 per conversion). It has been paused since Nov 4. Treat
+    those numbers as the baseline REK inherited. While it is paused for the
+    rebuild, report the account as "paused, pre-launch" and do not flag zero
+    spend or no changes.
+  - Flag before launch: the inherited campaign's $130/day is about $3,950/mo
+    against a $1,500 combined budget, with kitchen planned at $500. It has
+    to be rebuilt or cut to plan before anyone enables it. Its ad lands on
+    keeganconstructionfl.com, a kitchen landing page that carries the Ads
+    tag. The site of record is keeganconstructionllc.com, where the new
+    landing pages go. Two "Calls from ads" actions and "Submit lead form
+    (3)" are enabled and primary, so check calls for double counting when
+    scoring Conversion Tracking.
 - Logins seen in change history: sheokand003 (gmail) is Manoj, REK's PPC
   manager. paidads@rekmarketing.com is Navdeep from Nucleo. Both count as
   REK work.
