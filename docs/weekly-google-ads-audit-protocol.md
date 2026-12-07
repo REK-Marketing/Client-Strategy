@@ -223,6 +223,53 @@ as fact.
 - Ask what the client's primary conversion actually is before scoring
   Conversion Tracking. A showroom's primary can be Get Directions.
 
+## Statistical gates (Tom, Dec 7, 2026)
+
+Nothing in the report may be knee-jerk. A recommendation that says "this
+performs worse than that" needs data that clears the gate below. The Dec 7
+report's keyword pauses for six accounts were re-tested this way and none
+survived; several of the keywords had converted over 90 days.
+
+- Two kinds of item. A verified break is something objectively misconfigured
+  that you saw this run (an ad group paused inside an enabled campaign, call
+  reporting off, a tag that double counts, a search term that is not the
+  client's business by definition). It needs evidence, not a sample. A
+  performance change is everything else: pausing a keyword, adding a
+  negative because a term "does not convert", budgets, bids, calling a
+  trend. When unsure, it is a performance change.
+- Judge performance on the last 90 days minus the conversion-lag holdback
+  (at least 3 days), never on 30 days or one week.
+- Zero conversions: flag only when the chance of seeing zero at the
+  campaign's own conversion rate (account rate if the campaign has under 30
+  conversions) is below 0.05 divided by the number of items scanned, and the
+  cost is at least one target CPA. Run `python tools/adstats.py zero-conv`.
+- CPA, budget, bid strategy: at least 30 conversions in the window, and
+  quote the 90 percent range from `tools/adstats.py cpa`. "Above target"
+  means the whole range is above it. With no target CPA on file, say so and
+  ask Tom; do not use the campaign's own trailing CPA as its target.
+- A is better than B (ad groups, devices, periods): `tools/adstats.py
+  compare`, with `--tests` set to the number of segments compared.
+- Trend: `tools/adstats.py trend` on at least 9 weekly values. Inside the
+  band, do not explain it and do not act on it. The week-over-week table is
+  context only and must never drive an item in the action plan.
+- Below a gate, the item goes in a "Not enough data yet" list with the
+  number needed and the date it becomes readable. Nothing else.
+- The 30-day "cost over $10, zero conversions" list is a watch list. It is
+  never a pause list.
+- Before comparing CPA or conversion rate across two periods, list the
+  conversion actions counted in each. If the set changed, the periods cannot
+  be compared (Rover Veterinary Care, Sept 2026: call reporting went off and
+  the website call action was swapped, which looked like a CPA doubling).
+- Before recommending that a negative list be attached, test every entry
+  against the campaign's enabled keywords and its converting search terms
+  (Aqua Coat's master list would block 6 of 19 converting terms).
+- Before recommending anything on an account, read its change history for a
+  change set posted in the last 14 days and do not recommend over it. Check
+  campaign-level negatives as well as shared lists before proposing a
+  negative.
+- Count enabled ads per enabled ad group from ad_group_ad before writing
+  "one RSA per ad group".
+
 ## Cost discipline
 
 Full deep-dives on all ~25 accounts every week is wasteful. Sweep-score all
