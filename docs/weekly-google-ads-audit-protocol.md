@@ -171,6 +171,16 @@ as fact.
 - Logins seen in change history: sheokand003 (gmail) is Manoj, REK's PPC
   manager. paidads@rekmarketing.com is Navdeep from Nucleo. Both count as
   REK work.
+- PPC ownership since Dec 3, 2026 (Tom's email to Manoj, "Account
+  management changes going forward"): Tom manages Rover Veterinary Care,
+  Florida Sealcoating, All Phase Pool Remodeling, Aqua Coat, Affordable
+  Critter Solutions and The Counseling Group himself. Manoj keeps Precision
+  GPR only, at 4 hours a week, and owes a short weekly note on it. As of
+  Dec 7 Manoj's login is off the MCC and remains only as a Standard user on
+  Precision GPR, so a sheokand003 change in any other account after Dec 3
+  is an anomaly to flag at the top of the report. Address change lists for
+  the six accounts to Tom, not Manoj. Tom often works in Editor, so read
+  change_status before calling any of the six untouched.
 - Premium Medication Refills (722-095-3380): paused as of Sep 2026. Report
   as paused; no change list until it restarts.
 - Scope (Tom, Sep 4, 2026): Local Services Ads campaigns and LSA-only
