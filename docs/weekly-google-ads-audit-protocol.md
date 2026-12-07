@@ -115,6 +115,22 @@ as fact.
 - Herrell Plumbing (113-422-7395): PPC is REK-managed as of Nov 2, 2026
   (rek-gsc-pipeline PR #471). Score it like any other search account. Before
   that date REK ran the LSA only and the client ran its own Smart campaigns.
+- Rover Veterinary Care (750-667-5721): account call reporting is OFF on
+  purpose (Tom, Dec 7, 2026). The practice takes text messages on its real
+  number and a Google forwarding number does not pass texts through, so no
+  number swap is allowed, in ads or on the website. Do not flag call
+  reporting off, zero "Calls from ads", or zero phone_calls as a tracking
+  break, and do not recommend a Google forwarding number or website call
+  conversion. Consequences to carry into every read of this account: calls
+  from ads are not measurable (about 17 to 26 a month were recorded June to
+  August 2026, none since September, and call-button taps run 0 to 1 a
+  month, so there is no proxy); the counted actions since September are
+  Book appointment, Click to call (on website) and the contact form;
+  reported CPA overstates the true cost per lead; and nothing before
+  September 2026 can be compared with anything after it. The baseline under
+  the current definition is Sep 7 to Nov 29, 2026: $4,943 for 41
+  conversions, $121 (90 percent range 93 to 159), with the campaigns dark
+  Nov 15 to 29.
 - Keegan Construction (145-989-4386): new REK client, linked to the MCC on
   Dec 3, 2026, which is also the Service Start Date in the service agreement
   (revised Nov 30, 2026). Full-service client: new website, local SEO, Google
