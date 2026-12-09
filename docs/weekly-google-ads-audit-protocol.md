@@ -234,7 +234,7 @@ use this copy, taken Dec 9, 2026:
 | Progetto Shades | 416-010-8247 | $2,600 | |
 | Quality Paralegal Services | 447-153-2607 | $1,520 | since Nov 2026 |
 | Rover Veterinary Care | 750-667-5721 | $2,000 | can go to $2,200. Jupiter account only |
-| Scootz | 185-574-5478 | $1,500 | |
+| Scootz | 185-574-5478 | $2,280 | $75 a day since Nov 1, 2026. Confirmed by Tom Dec 9 (was $1,500) |
 
 Marked not managed by REK, so no budget check: Filutowski Eye Institute,
 Spectrum Electric. No agreed budget on file as of Dec 9: The Counseling
