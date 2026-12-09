@@ -98,7 +98,10 @@ as fact.
   (no BAA). Small numbers are normal.
 - Patio Style (596-555-8707): the client's primary conversion is Get
   Directions to the showroom, then phone calls, then contact submissions.
-  Directions counted as primary is intended. Do not flag it.
+  Directions counted as primary is intended. Do not flag it. Agreed budget
+  is $2,000 a month (see Agreed monthly budgets). All changes in this
+  account are Navdeep's (paidads@); nobody else is assigned to it, so the
+  weekly report is the check on its spend.
 - Premium Walk-In Clinic (279-265-7852): no longer a REK client as of
   Sep 15, 2026, and already unlinked from the MCC (confirmed by the Sep 14
   run). Its absence is expected, not a vanish alert. Exclude it from the
@@ -205,13 +208,70 @@ as fact.
   Remodeling) are out of scope for the weekly report until Tom says
   otherwise. Search accounts only.
 
+## Agreed monthly budgets (added Dec 9, 2026)
+
+Patio Style ran 61 percent over its agreed $2,000 in November ($3,219) and
+spent $1,540 in the first eight days of December. No check caught it,
+because every check compared spend with the daily budgets inside the
+account, and new campaigns had raised those. The agreed figure is what the
+client approved. The daily budgets are only what the campaigns are allowed
+to spend. Check both.
+
+The source of truth is the dashboard Budgets page (BigQuery table
+`gsc_data.client_budgets`, channel `ppc`, latest row on or before the month,
+keyed by ad account). Read it there when BigQuery is reachable. Otherwise
+use this copy, taken Dec 9, 2026:
+
+| Account | ID | Agreed per month | Note |
+|---|---|---|---|
+| American Impact | 974-265-3397 | $25,000 | since Nov 2026 |
+| Florida Sealcoating | 168-852-7101 | $3,000 | |
+| Herrell Plumbing | 113-422-7395 | $1,000 | PPC only, since Nov 2026 |
+| Keegan Construction | 145-989-4386 | $1,500 | Search and LSA combined |
+| M&S Asphalt Paving | 827-724-4095 | $1,200 | |
+| Patio Style | 596-555-8707 | $2,000 | set Oct 15, 2026 |
+| Precision GPR | 554-113-4760 | $2,500 | hard max $2,500 |
+| Progetto Shades | 416-010-8247 | $2,600 | |
+| Quality Paralegal Services | 447-153-2607 | $1,520 | since Nov 2026 |
+| Rover Veterinary Care | 750-667-5721 | $2,000 | can go to $2,200. Jupiter account only |
+| Scootz | 185-574-5478 | $1,500 | |
+
+Marked not managed by REK, so no budget check: Filutowski Eye Institute,
+Spectrum Electric. No agreed budget on file as of Dec 9: The Counseling
+Group, All Phase Pool Remodeling, Aqua Coat, Affordable Critter Solutions,
+Byers Fence, Rover Veterinary Care Reno, REK Marketing (internal). List
+these in the report as "no agreed budget on file" every week until one is
+entered.
+
+For every account with an agreed budget, every week:
+
+- Report last full calendar month's spend against the agreed figure.
+- Report month-to-date spend, and a projection: spend so far plus the
+  remaining days at the current daily rate, capped at the enabled daily
+  budgets.
+- Report enabled daily budgets x 30.4 against the agreed figure.
+- Over 110 percent on spend or projection (or over the max when one is
+  set) is an attention item at the top of the report, whatever the Health
+  Score says. Daily budgets that allow more than 120 percent are a finding
+  even when spend is still inside the budget.
+- Compare one ad account with its own budget. Two accounts can share a
+  client name (Rover Jupiter and Rover Reno); never add their spend
+  together against one account's budget.
+- Say who raised the budgets or added the campaigns, from change history.
+- This is a contract check, not a performance recommendation, so the
+  statistical gates do not apply to flagging it. Which campaigns to cut is
+  a performance call and does go through the gates.
+
 ## Audit hygiene (added Sep 4, 2026 after review)
 
 - Before calling a conversion action dead or "zero for N months", find out
   when it was created (change history, or the Known account context above).
   Report zeros only for the window the tag has existed.
 - Compare spend against budget x serving days, not against a remembered
-  monthly figure. A budget change explains most "overspend" flags.
+  monthly figure. A budget change explains most "overspend" flags. This
+  rule is about day-to-day pacing. It does not replace the agreed monthly
+  budget check above: a budget change explains an overspend, it does not
+  excuse one the client never approved.
 - Read change_event for the last 30 days before writing findings. REK
   hand-work often explains what looks like an anomaly. Hand-work the API
   cannot see belongs in Known account context.
