@@ -107,10 +107,12 @@ as fact.
   model, not a tracking fault.
 - Attribution model switch (fleet): Google emailed that last-click
   conversion actions move to data-driven attribution on or after Dec 24,
-  2026. Still on last click as of Dec 10: Quality Paralegal "Calls from
-  website (ads pages)", American Impact "Submit lead form" and two
-  secondary actions, All Phase Jacksonville LSA "Submit lead form", Jupiter
-  Boat Supply "Purchase (1)". When one of these changes model, name the
+  2026. Tom switched Quality Paralegal's "Calls from website (ads pages)"
+  on Dec 10, 2026 (confirmed by API), so all four of its lead actions are
+  data-driven. Still on last click as of Dec 10: American Impact "Submit
+  lead form" and two secondary actions, All Phase Jacksonville LSA "Submit
+  lead form", Jupiter Boat Supply "Purchase (1)". When one of these changes
+  model, name the
   date in the report and do not read fractional conversions or a small
   shift of credit between campaigns as a performance change. Google's own
   actions (Local actions, Clicks to call, Smart campaign, LSA leads) stay
