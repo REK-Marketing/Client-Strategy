@@ -101,7 +101,20 @@ as fact.
   Directions counted as primary is intended. Do not flag it. Agreed budget
   is $2,000 a month (see Agreed monthly budgets). All changes in this
   account are Navdeep's (paidads@); nobody else is assigned to it, so the
-  weekly report is the check on its spend.
+  weekly report is the check on its spend. Tom switched its ten eligible
+  conversion actions from last click to data-driven attribution on Dec 10,
+  2026 (confirmed by API). Fractional conversions after that date are the
+  model, not a tracking fault.
+- Attribution model switch (fleet): Google emailed that last-click
+  conversion actions move to data-driven attribution on or after Dec 24,
+  2026. Still on last click as of Dec 10: Quality Paralegal "Calls from
+  website (ads pages)", American Impact "Submit lead form" and two
+  secondary actions, All Phase Jacksonville LSA "Submit lead form", Jupiter
+  Boat Supply "Purchase (1)". When one of these changes model, name the
+  date in the report and do not read fractional conversions or a small
+  shift of credit between campaigns as a performance change. Google's own
+  actions (Local actions, Clicks to call, Smart campaign, LSA leads) stay
+  on last click and that is expected.
 - Premium Walk-In Clinic (279-265-7852): no longer a REK client as of
   Sep 15, 2026, and already unlinked from the MCC (confirmed by the Sep 14
   run). Its absence is expected, not a vanish alert. Exclude it from the
