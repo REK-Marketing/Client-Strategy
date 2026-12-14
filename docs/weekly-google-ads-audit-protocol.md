@@ -237,11 +237,13 @@ to spend. Check both.
 The source of truth is the dashboard Budgets page (BigQuery table
 `gsc_data.client_budgets`, channel `ppc`, latest row on or before the month,
 keyed by ad account). Read it there when BigQuery is reachable. Otherwise
-use this copy, taken Dec 9, 2026:
+use this copy, taken Dec 14, 2026:
 
 | Account | ID | Agreed per month | Note |
 |---|---|---|---|
+| All Phase Pool Remodeling | 103-111-7688 | $1,000 | search only, agreed Feb 9, 2026. Entered Dec 14 |
 | American Impact | 974-265-3397 | $25,000 | since Nov 2026 |
+| Aqua Coat Pool Plastering | 285-714-0527 | $500 | cut from $1,000 on Jul 16, 2026. Entered Dec 14 |
 | Florida Sealcoating | 168-852-7101 | $3,000 | |
 | Herrell Plumbing | 113-422-7395 | $1,000 | PPC only, since Nov 2026 |
 | Keegan Construction | 145-989-4386 | $1,500 | Search and LSA combined |
@@ -250,13 +252,13 @@ use this copy, taken Dec 9, 2026:
 | Precision GPR | 554-113-4760 | $2,500 | hard max $2,500 |
 | Progetto Shades | 416-010-8247 | $2,600 | |
 | Quality Paralegal Services | 447-153-2607 | $1,520 | since Nov 2026 |
-| Rover Veterinary Care | 750-667-5721 | $2,000 | can go to $2,200. Jupiter account only |
+| Rover Veterinary Care | 750-667-5721 | $2,500 | since Dec 2026, Tom Dec 14 (was $2,000, max $2,200). Katie wants more bookings. Jupiter account only |
 | Scootz | 185-574-5478 | $2,280 | $75 a day since Nov 1, 2026. Confirmed by Tom Dec 9 (was $1,500) |
 
 Marked not managed by REK, so no budget check: Filutowski Eye Institute,
-Spectrum Electric. No agreed budget on file as of Dec 9: The Counseling
-Group, All Phase Pool Remodeling, Aqua Coat, Affordable Critter Solutions,
-Byers Fence, Rover Veterinary Care Reno, REK Marketing (internal). List
+Spectrum Electric. No agreed budget on file as of Dec 14: The Counseling
+Group, Affordable Critter Solutions, Byers Fence, Rover Veterinary Care
+Reno, REK Marketing (internal). List
 these in the report as "no agreed budget on file" every week until one is
 entered.
 
