@@ -109,9 +109,8 @@ as fact.
   conversion actions move to data-driven attribution on or after Dec 24,
   2026. Tom switched Quality Paralegal's "Calls from website (ads pages)"
   on Dec 10, 2026 (confirmed by API), so all four of its lead actions are
-  data-driven. Still on last click as of Dec 10: American Impact "Submit
-  lead form" and two secondary actions, All Phase Jacksonville LSA "Submit
-  lead form", Jupiter Boat Supply "Purchase (1)". When one of these changes
+  data-driven. Still on last click as of Dec 10: All Phase Jacksonville LSA
+  "Submit lead form", Jupiter Boat Supply "Purchase (1)". When one of these changes
   model, name the
   date in the report and do not read fractional conversions or a small
   shift of credit between campaigns as a performance change. Google's own
@@ -121,6 +120,10 @@ as fact.
   Sep 15, 2026, and already unlinked from the MCC (confirmed by the Sep 14
   run). Its absence is expected, not a vanish alert. Exclude it from the
   fleet table, scoring, deep dives, and worklists.
+- American Impact (974-265-3397): no longer a REK client (Tom, Dec 29,
+  2026). Its MCC link read INACTIVE on the Dec 24 and Dec 29 runs. Its
+  absence is expected, not a vanish alert. Exclude it from the fleet table,
+  scoring, deep dives, worklists and the budget check.
 - Precision GPR (554-113-4760): under active cleanup since Aug 2026 (bids,
   negatives, conversion fix); expect deliberate week-over-week changes.
   Monthly PPC budget is $2,500 (Tom, Nov 4, 2026), about $82/day, but Tom
@@ -242,7 +245,6 @@ use this copy, taken Dec 14, 2026:
 | Account | ID | Agreed per month | Note |
 |---|---|---|---|
 | All Phase Pool Remodeling | 103-111-7688 | $1,000 | search only, agreed Feb 9, 2026. Entered Dec 14 |
-| American Impact | 974-265-3397 | $25,000 | since Nov 2026 |
 | Aqua Coat Pool Plastering | 285-714-0527 | $500 | cut from $1,000 on Jul 16, 2026. Entered Dec 14 |
 | Florida Sealcoating | 168-852-7101 | $3,000 | |
 | Herrell Plumbing | 113-422-7395 | $1,000 | PPC only, since Nov 2026 |
