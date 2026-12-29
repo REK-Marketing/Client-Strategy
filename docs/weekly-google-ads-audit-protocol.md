@@ -124,6 +124,15 @@ as fact.
   2026). Its MCC link read INACTIVE on the Dec 24 and Dec 29 runs. Its
   absence is expected, not a vanish alert. Exclude it from the fleet table,
   scoring, deep dives, worklists and the budget check.
+- ProShield (771-172-8482): search restarted Dec 14, 2026 on Manual CPC
+  ($49 a day Repair, $5 a day Brand). Budget is $1,500 until a review on
+  Jan 19, 2027 (Tom, Dec 29). Tom is editing the search campaign most days;
+  do not recommend over his change set. LSA is on at $168 a day with no
+  lead since Nov 1, 2026.
+- REK Marketing internal (390-315-5264): Tom paused the last live campaign
+  (Philadelphia) on Dec 29, 2026, after $2,538 and one lead in 90 days. All
+  four campaigns read PAUSED by API that day. Zero spend is expected. Leave
+  it out of scoring while paused.
 - Precision GPR (554-113-4760): under active cleanup since Aug 2026 (bids,
   negatives, conversion fix); expect deliberate week-over-week changes.
   Monthly PPC budget is $2,500 (Tom, Nov 4, 2026), about $82/day, but Tom
@@ -253,6 +262,7 @@ use this copy, taken Dec 14, 2026:
 | Patio Style | 596-555-8707 | $2,000 | set Oct 15, 2026 |
 | Precision GPR | 554-113-4760 | $2,500 | hard max $2,500 |
 | Progetto Shades | 416-010-8247 | $2,600 | |
+| ProShield | 771-172-8482 | $1,500 | Tom, Dec 29, 2026: "1500 for the next 3 weeks, then we can review". Review Jan 19, 2027. Monthly rate or three-week total, and whether LSA is included, not yet confirmed |
 | Quality Paralegal Services | 447-153-2607 | $1,520 | since Nov 2026 |
 | Rover Veterinary Care | 750-667-5721 | $2,500 | since Dec 2026, Tom Dec 14 (was $2,000, max $2,200). Katie wants more bookings. Jupiter account only |
 | Scootz | 185-574-5478 | $2,280 | $75 a day since Nov 1, 2026. Confirmed by Tom Dec 9 (was $1,500) |
