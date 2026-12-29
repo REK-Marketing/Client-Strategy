@@ -127,8 +127,10 @@ as fact.
 - ProShield (771-172-8482): search restarted Dec 14, 2026 on Manual CPC
   ($49 a day Repair, $5 a day Brand). Budget is $1,500 a month until a review
   on Jan 19, 2027 (Tom, Dec 29); $54 a day paces about $1,640. Tom is editing the search campaign most days;
-  do not recommend over his change set. LSA is on at $168 a day with no
-  lead since Nov 1, 2026.
+  do not recommend over his change set. The $1,500 covers search only. REK
+  does not manage ProShield's LSA and only has visibility (Tom, Dec 29):
+  let it run, do not score or flag it, and keep its spend and its daily
+  budget out of the agreed-budget check.
 - REK Marketing internal (390-315-5264): Tom paused the last live campaign
   (Philadelphia) on Dec 29, 2026, after $2,538 and one lead in 90 days. All
   four campaigns read PAUSED by API that day. Zero spend is expected. Leave
@@ -262,7 +264,7 @@ use this copy, taken Dec 14, 2026:
 | Patio Style | 596-555-8707 | $2,000 | set Oct 15, 2026 |
 | Precision GPR | 554-113-4760 | $2,500 | hard max $2,500 |
 | Progetto Shades | 416-010-8247 | $2,600 | |
-| ProShield | 771-172-8482 | $1,500 | per month (Tom, Dec 29, 2026), held for three weeks, review Jan 19, 2027. Whether LSA is included is not yet confirmed |
+| ProShield | 771-172-8482 | $1,500 | per month, search only (Tom, Dec 29, 2026), held for three weeks, review Jan 19, 2027. LSA is not covered and not REK-managed |
 | Quality Paralegal Services | 447-153-2607 | $1,520 | since Nov 2026 |
 | Rover Veterinary Care | 750-667-5721 | $2,500 | since Dec 2026, Tom Dec 14 (was $2,000, max $2,200). Katie wants more bookings. Jupiter account only |
 | Scootz | 185-574-5478 | $2,280 | $75 a day since Nov 1, 2026. Confirmed by Tom Dec 9 (was $1,500) |
